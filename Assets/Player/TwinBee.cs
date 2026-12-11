@@ -9,7 +9,7 @@ public class TwinBee : MonoBehaviour
 {
     [Header("Prefabs")]
     [SerializeField] GameObject shotPrefab;
-    [SerializeField] GameObject bombPrefab; // bomba inicial
+    [SerializeField] GameObject bombPrefab;
     [SerializeField] int bombAmmo;
     [SerializeField] Transform shotPosition;
 

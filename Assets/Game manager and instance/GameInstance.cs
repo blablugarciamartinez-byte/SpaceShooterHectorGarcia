@@ -139,7 +139,6 @@ public class GameInstance : MonoBehaviour
         enemiesMinSpawn = 1;
         enemiesMinSpawnTime = 1f;
         enemiesMaxSpawnTime = 5f;
-        Debug.Log("aaaaa");
     }
 
     IEnumerator LevelCountdown()
