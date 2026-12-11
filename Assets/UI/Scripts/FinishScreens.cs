@@ -14,9 +14,15 @@ public class FinishScreens : MonoBehaviour
 
     private void Start()
     {
+        Debug.Log("Vidas al abrir la pantalla final: " + GameInstance.Instance.GetLives());
         mainText.text = GameInstance.Instance.GetGameOverText();
         secondButtonText.text = GameInstance.Instance.GetButtonText();
         finishMessage.text = GameInstance.Instance.GetFinishMessage();
+        if (GameInstance.Instance.GetLives() <= 0)
+        {
+            Debug.Log("Antes de llamar al reseteo");
+            GameInstance.Instance.ResetStats();
+        }
     }
 
     public void BackToMenu()
@@ -26,10 +32,6 @@ public class FinishScreens : MonoBehaviour
 
     public void Retry()
     {
-        if (IsGameOver)
-        {
-            GameInstance.Instance.Reset();
-        }
         SceneManager.LoadScene(gameSceneName);
     }
 }

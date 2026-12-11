@@ -1,6 +1,4 @@
 using System.Collections;
-using System.Threading;
-using Unity.Tutorials.Editor.Paragraphs;
 using UnityEngine;
 
 public class DropBomb : MonoBehaviour

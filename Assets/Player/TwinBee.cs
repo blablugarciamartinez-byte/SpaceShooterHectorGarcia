@@ -10,7 +10,7 @@ public class TwinBee : MonoBehaviour
     [Header("Prefabs")]
     [SerializeField] GameObject shotPrefab;
     [SerializeField] GameObject bombPrefab; // bomba inicial
-    [SerializeField] int bombAmmo = 5;
+    [SerializeField] int bombAmmo;
     [SerializeField] Transform shotPosition;
 
     [Header("Input Actions")]
@@ -24,6 +24,12 @@ public class TwinBee : MonoBehaviour
     private GameObject currentBombPrefab; // prefab de la bomba actual
 
     private float minX, maxX, minY, maxY; // límites de la cámara
+
+    [Header("Sounds")]
+    [SerializeField] private AudioClip shootSound;
+    [SerializeField] private AudioClip hitSound;
+    [SerializeField] private AudioClip bombSound;
+    private AudioSource audioSource;
 
 
 
@@ -57,6 +63,7 @@ public class TwinBee : MonoBehaviour
 
     void Start()
     {
+        audioSource = GetComponent<AudioSource>();
         lives = GameInstance.Instance.GetLives();
         bombAmmo = GameInstance.Instance.GetAmmo();
         Camera cam = Camera.main;
@@ -81,6 +88,7 @@ public class TwinBee : MonoBehaviour
         {
             mustShot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            audioSource.PlayOneShot(shootSound);
         }
         transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
 
@@ -88,9 +96,10 @@ public class TwinBee : MonoBehaviour
         {
             if (bombAmmo > 0)
             {
-                GameInstance.Instance.SetAmmo(bombAmmo);
                 Instantiate(currentBombPrefab, shotPosition.position, Quaternion.identity);
+                audioSource.PlayOneShot(bombSound);
                 bombAmmo -= 1;
+                GameInstance.Instance.SetAmmo(bombAmmo);
             }
             mustBomb = false;
         }
@@ -134,6 +143,7 @@ public class TwinBee : MonoBehaviour
         {
             case "Enemy":
                 lives--;
+                audioSource.PlayOneShot(hitSound);
                 GameInstance.Instance.SetLives(lives);
                 if (lives <= 0)
                 {
@@ -168,5 +178,7 @@ public class TwinBee : MonoBehaviour
             currentBombPrefab = prefab;
             bombAmmo = 5;
         }
+
+        GameInstance.Instance.SetAmmo(bombAmmo);
     }
 }

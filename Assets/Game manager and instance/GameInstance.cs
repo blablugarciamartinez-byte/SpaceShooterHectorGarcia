@@ -7,8 +7,8 @@ public class GameInstance : MonoBehaviour
 {
     public static GameInstance Instance { get; private set; }
     private int level = 1;
-    private int lives;
-    private int ammo;
+    private int lives = 3;
+    private int ammo = 5;
     private int enemiesDestroyed = 0;
     private float levelDuration = 30f;
     private int enemiesMaxSpawn = 5;
@@ -128,7 +128,7 @@ public class GameInstance : MonoBehaviour
         return finishMessage;
     }
 
-    public void Reset()
+    public void ResetStats()
     {
         level = 1;
         lives = 3;
@@ -139,7 +139,8 @@ public class GameInstance : MonoBehaviour
         enemiesMinSpawn = 1;
         enemiesMinSpawnTime = 1f;
         enemiesMaxSpawnTime = 5f;
-}
+        Debug.Log("aaaaa");
+    }
 
     IEnumerator LevelCountdown()
     {

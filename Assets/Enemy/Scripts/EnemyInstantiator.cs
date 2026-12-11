@@ -30,7 +30,7 @@ public class EnemyInstantiator : MonoBehaviour
             float randx = Random.Range(topLeft.position.x, bottomRight.position.x);
             float randy = Random.Range(topLeft.position.y, bottomRight.position.y);
 
-            int randEnemy = Random.Range(0, enemyPrefabs.Length-1);
+            int randEnemy = Random.Range(0, enemyPrefabs.Length);
             int spawnAmount = Random.Range(1, maxSpawnAmount);
             for (int i = 1; i < spawnAmount; i++)
             {
