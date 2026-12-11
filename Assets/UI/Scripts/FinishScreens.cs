@@ -10,7 +10,6 @@ public class FinishScreens : MonoBehaviour
     [SerializeField] private TMP_Text mainText;
     [SerializeField] private TMP_Text secondButtonText;
     [SerializeField] private TMP_Text finishMessage;
-    private bool IsGameOver = false;
 
     private void Start()
     {
