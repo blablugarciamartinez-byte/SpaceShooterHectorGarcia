@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d4e68a2b4a4dba748ba187368213f3f2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - shotPrefab: {fileID: 2510104882905541223, guid: 1e5a925ffa3a9ea4cbf49a0f71c9370e, type: 3}
+  - shotPosition: {instanceID: 0}
+  - move: {instanceID: 0}
+  - shoot: {instanceID: 0}
+  - bomb: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

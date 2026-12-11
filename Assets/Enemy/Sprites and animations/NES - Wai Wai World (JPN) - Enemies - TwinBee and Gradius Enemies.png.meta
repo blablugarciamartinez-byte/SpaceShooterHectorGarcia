@@ -1,0 +1,1101 @@
+fileFormatVersion: 2
+guid: 6f52b1c008e93b043ac9f531f627ccf4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6301161597707449846
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_0
+  - first:
+      213: -289073023029465305
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_1
+  - first:
+      213: 7684934624763508378
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_2
+  - first:
+      213: -4635680217255481779
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_3
+  - first:
+      213: 6317141806789186438
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_4
+  - first:
+      213: 1708553848352558375
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_5
+  - first:
+      213: 2265089385552206013
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_6
+  - first:
+      213: 4841923395020568882
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_7
+  - first:
+      213: 4571431258512446897
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_8
+  - first:
+      213: 764088205280039232
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_9
+  - first:
+      213: 2111814845958287461
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_10
+  - first:
+      213: -5257286968752730868
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_11
+  - first:
+      213: 2402443439085661471
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_12
+  - first:
+      213: -9205251091903405192
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_13
+  - first:
+      213: -7245838288354903641
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_14
+  - first:
+      213: 5284607899188846492
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_15
+  - first:
+      213: 1381800532716254658
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_16
+  - first:
+      213: 7843628574588959156
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_17
+  - first:
+      213: -7930053926216341694
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_18
+  - first:
+      213: 3705889539243899182
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_19
+  - first:
+      213: 1989439782013762401
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_20
+  - first:
+      213: -1826207337099150750
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_21
+  - first:
+      213: -4310715642179211976
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_22
+  - first:
+      213: 6263576685956824085
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_23
+  - first:
+      213: -706495290249443558
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_24
+  - first:
+      213: -3867933392613093192
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_25
+  - first:
+      213: 6147182056183893300
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_26
+  - first:
+      213: -3325528733990705926
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_27
+  - first:
+      213: -8444013952666495221
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_28
+  - first:
+      213: 5728462229378731344
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_29
+  - first:
+      213: 7387589150738051928
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_30
+  - first:
+      213: -4968184880292679994
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_31
+  - first:
+      213: 5988026399691064603
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_32
+  - first:
+      213: 8502591377114263922
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_33
+  - first:
+      213: 6173194634364877798
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_34
+  - first:
+      213: -5315896954881452851
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_35
+  - first:
+      213: 1399631633205504615
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_36
+  - first:
+      213: 8212968847314716337
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_37
+  - first:
+      213: -1794444807795423334
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_38
+  - first:
+      213: 6852705230052087951
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_39
+  - first:
+      213: 6982735815930402282
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_40
+  - first:
+      213: 6964880144230196405
+    second: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 51
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f57faf8619327750800000000000000
+      internalID: 6301161597707449846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 34
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f2e2cfd910dfbf0800000000000000
+      internalID: -289073023029465305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96f02f135f56aa60800000000000000
+      internalID: 7684934624763508378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_3
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 34
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e6e2e3761caafb0800000000000000
+      internalID: -4635680217255481779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683507de00ffaa750800000000000000
+      internalID: 6317141806789186438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_5
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 34
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d4eaa3ca006b710800000000000000
+      internalID: 1708553848352558375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_6
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 51
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8d8529bc63f6f10800000000000000
+      internalID: 2265089385552206013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_7
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 34
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239bad59ca7f13340800000000000000
+      internalID: 4841923395020568882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_8
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 51
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b550c6528cf07f30800000000000000
+      internalID: 4571431258512446897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 34
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04158c4ac269a9a00800000000000000
+      internalID: 764088205280039232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 51
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5607dbcd96cae4d10800000000000000
+      internalID: 2111814845958287461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 34
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d04313b5d5a07b0800000000000000
+      internalID: -5257286968752730868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_12
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d2ba34491375120800000000000000
+      internalID: 2402443439085661471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_13
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 34
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87322d647e0604080800000000000000
+      internalID: -9205251091903405192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_14
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 51
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a97ea2877c917b90800000000000000
+      internalID: -7245838288354903641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_15
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 34
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fdf50a2e2b65940800000000000000
+      internalID: 5284607899188846492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_16
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 51
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c57ffe63442d2310800000000000000
+      internalID: 1381800532716254658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_17
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 34
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b97a7a91aa2adc60800000000000000
+      internalID: 7843628574588959156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_18
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 51
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247ee2628f9c2f190800000000000000
+      internalID: -7930053926216341694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_19
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 34
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29f77bb6e6fd6330800000000000000
+      internalID: 3705889539243899182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 51
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bf5f4f0f8eb9b10800000000000000
+      internalID: 1989439782013762401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_21
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 52
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a3ef14a1208a6e0800000000000000
+      internalID: -1826207337099150750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_23
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 6
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51cffdd5fc1bce650800000000000000
+      internalID: 6263576685956824085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_26
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 6
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d0f7cc28d2f4550800000000000000
+      internalID: 6147182056183893300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_28
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 19
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b071fd06c06d0da80800000000000000
+      internalID: -8444013952666495221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_29
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 16
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d8c530c069f7f40800000000000000
+      internalID: 5728462229378731344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8537544013df58660800000000000000
+      internalID: 7387589150738051928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_31
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 16
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce20b78c267d0bb0800000000000000
+      internalID: -4968184880292679994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_32
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 16
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b154f3bd84eb91350800000000000000
+      internalID: 5988026399691064603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_33
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 16
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271f13f0fc54ff570800000000000000
+      internalID: 8502591377114263922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_34
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 17
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb7aae10d79ba550800000000000000
+      internalID: 6173194634364877798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_35
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 16
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4d5b562e32a36b0800000000000000
+      internalID: -5315896954881452851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_36
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 16
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a2d990e8d7c6310800000000000000
+      internalID: 1399631633205504615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_38
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 16
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a974f4664f9d817e0800000000000000
+      internalID: -1794444807795423334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_39
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 23
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8857bb7913b91f50800000000000000
+      internalID: 6852705230052087951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_40
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 0
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5ddec7a39a7e060800000000000000
+      internalID: 6982735815930402282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_41
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b42304f69938a060800000000000000
+      internalID: 6964880144230196405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9477faca4a8ca364da00c40804f82889
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_0: 6301161597707449846
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_1: -289073023029465305
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_10: 2111814845958287461
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_11: -5257286968752730868
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_12: 2402443439085661471
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_13: -9205251091903405192
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_14: -7245838288354903641
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_15: 5284607899188846492
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_16: 1381800532716254658
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_17: 7843628574588959156
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_18: -7930053926216341694
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_19: 3705889539243899182
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_2: 7684934624763508378
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_20: 1989439782013762401
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_21: -1826207337099150750
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_22: -4310715642179211976
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_23: 6263576685956824085
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_24: -706495290249443558
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_25: -3867933392613093192
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_26: 6147182056183893300
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_27: -3325528733990705926
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_28: -8444013952666495221
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_29: 5728462229378731344
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_3: -4635680217255481779
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_30: 7387589150738051928
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_31: -4968184880292679994
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_32: 5988026399691064603
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_33: 8502591377114263922
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_34: 6173194634364877798
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_35: -5315896954881452851
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_36: 1399631633205504615
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_37: 8212968847314716337
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_38: -1794444807795423334
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_39: 6852705230052087951
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_4: 6317141806789186438
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_40: 6982735815930402282
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_41: 6964880144230196405
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_5: 1708553848352558375
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_6: 2265089385552206013
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_7: 4841923395020568882
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_8: 4571431258512446897
+      NES - Wai Wai World (JPN) - Enemies - TwinBee and Gradius Enemies_9: 764088205280039232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
