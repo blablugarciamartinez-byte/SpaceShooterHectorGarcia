@@ -13,6 +13,7 @@ public class FinishScreens : MonoBehaviour
 
     private void Start()
     {
+        GameInstance.Instance.StopLevelCoroutine();
         Debug.Log("Vidas al abrir la pantalla final: " + GameInstance.Instance.GetLives());
         mainText.text = GameInstance.Instance.GetGameOverText();
         secondButtonText.text = GameInstance.Instance.GetButtonText();
@@ -31,6 +32,7 @@ public class FinishScreens : MonoBehaviour
 
     public void Retry()
     {
+        GameInstance.Instance.RestartCoroutine();
         SceneManager.LoadScene(gameSceneName);
     }
 }

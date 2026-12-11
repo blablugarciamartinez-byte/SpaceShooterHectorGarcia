@@ -141,6 +141,15 @@ public class GameInstance : MonoBehaviour
         enemiesMaxSpawnTime = 5f;
     }
 
+    public void RestartCoroutine()
+    {
+        StartCoroutine(LevelCountdown());
+    }
+    public void StopLevelCoroutine()
+    {
+        StopAllCoroutines();
+    }
+
     IEnumerator LevelCountdown()
     {
         while (true)
